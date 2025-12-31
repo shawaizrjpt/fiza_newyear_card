@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy New Year Fiza ✨</title>
+<style>
+body{
+    margin:0;
+    height:100vh;
+    font-family:'Segoe UI',sans-serif;
+    background:url('https://images.rawpixel.com/image_800/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTA0L3JtNDU2LWItMTAuanBn.jpg') no-repeat center center/cover;
+    background-size:cover;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    overflow:hidden;
+}
+.box{
+    background:rgba(0,0,0,0.55);
+    color:white;
+    padding:45px 55px;
+    border-radius:25px;
+    text-align:center;
+    width:380px;
+    box-shadow:0 0 40px rgba(255,255,255,0.2);
+}
+button{
+    margin:10px;
+    padding:10px 22px;
+    border:none;
+    border-radius:20px;
+    background:#ff2f92;
+    color:white;
+    cursor:pointer;
+}
+.page{display:none;}
+.active{display:block;}
+h1{margin-bottom:15px;}
+p{font-size:17px; line-height:1.5;}
+.tease{color:#ffd1f2; margin-top:10px; font-size:15px;}
+</style>
+</head>
+<body>
+
+<div class="box">
+
+<!-- PAGE 1 -->
+<div id="p1" class="page active">
+    <h1>✨ Happy New Year Fiza ✨</h1>
+    <p>Shawaiz ne socha… 2026 ka mood tum hi select karo 😌</p>
+    <button onclick="go(2)">Chill & Cute 😄</button>
+    <button onclick="go(2)">Full Motivation 🔥</button>
+</div>
+
+<!-- PAGE 2 -->
+<div id="p2" class="page">
+    <h1>Question 1 😉</h1>
+    <p>Is saal sabse pehle kya chahiye?</p>
+    <button onclick="go(3)">New Memories 📸</button>
+    <button onclick="go(3)">Positive People 🌸</button>
+</div>
+
+<!-- PAGE 3 -->
+<div id="p3" class="page">
+    <h1>Question 2 😏</h1>
+    <p>Weekend vibe kaisi ho?</p>
+    <button onclick="go(4)">Lazy & Relaxed 🛋️</button>
+    <button onclick="go(4)">Fun & Adventure 🎢</button>
+</div>
+
+<!-- PAGE 4 -->
+<div id="p4" class="page">
+    <h1>Question 3 😄</h1>
+    <p>Favorite New Year snack kya ho?</p>
+    <button onclick="go(5)">Chocolate 🍫</button>
+    <button onclick="go(5)">Cake 🎂</button>
+</div>
+
+<!-- PAGE 5 -->
+<div id="p5" class="page">
+    <h1>Question 4 💫</h1>
+    <p>Best way to celebrate a surprise gift?</p>
+    <button onclick="go(6)">Share with friends 🥰</button>
+    <button onclick="go(6)">Keep it secret 🤫</button>
+</div>
+
+<!-- PAGE 6 -->
+<div id="p6" class="page">
+    <h1>Question 5 🎉</h1>
+    <p>Is saal ka fun goal kya hai?</p>
+    <button onclick="go(7)">Travel somewhere new ✈️</button>
+    <button onclick="go(7)">Learn something exciting 📚</button>
+</div>
+
+<!-- PAGE 7 (FINAL) -->
+<div id="p7" class="page">
+    <h1>2026 Vibes ✨</h1>
+    <p>
+        Fiza, ye saal tumhare liye full of joy, smiles, aur sweet memories ho…<br><br>
+        Har chhoti khushi tumhari din ko brighten kare, aur har pal tumhare saath thodi si magic feel ho 😄💖
+    </p>
+</div>
+
+</div>
+
+<script>
+function go(n){
+    document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+    document.getElementById('p'+n).classList.add('active');
+}
+</script>
+
+</body>
+</html>
